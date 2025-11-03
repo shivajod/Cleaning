@@ -1,0 +1,310 @@
+*{
+	margin:0;
+	padding:0;
+	/*background-color: #e7e7e9;*/
+	font-family: "roboto", sans-serif;
+
+}
+
+.navbar img{
+	margin-left: 10%;
+	margin-top:40px;
+}
+
+
+.navbar a{
+	display: inline-block;
+	  font-family: "roboto", sans-serif;
+	 text-decoration: none;
+	 font-weight: 400;
+	 color: black;
+	 font-size:17px;
+	 padding-right: 60px;
+}
+
+.about{
+	margin-left: 53%;
+	margin-top: -30px;
+
+}
+
+
+.box0{
+	margin-left: 43%;
+	margin-top: 7%;
+}
+
+
+
+input{
+	width: 518px;
+	height: 42px;
+	background-color: gray;
+	border-radius: 30px;
+	margin-top:10px ;
+}
+
+input::placeholder{
+	color: white;
+	font-size: 16px;
+	padding: 30px;
+	font-weight: 300;
+}
+
+
+form{
+	margin-left: 30%;
+	margin-top: 50px;
+}
+
+label{
+	font-weight: 300;
+}
+
+textarea{
+	width:518px;
+	height: 100px;
+	background-color: gray;
+	border-radius: 30px;
+	margin-top:10px ;
+}
+
+textarea::placeholder{
+	color: white;
+	font-size: 16px;
+	padding: 20px;
+	font-weight: 300;
+}
+
+button
+{
+	width: 120px;
+	height: 36px;
+	background-color: lightgreen;
+	border-radius: 30px;
+	margin-top: 10px;
+
+}
+
+
+
+.conbox1{
+
+	width: 642px;
+	height: 95px;
+	background-color: lightgray;
+	border-radius: 50px;
+
+}
+.conbox1:hover{
+	background-color: dimgray;
+}
+
+.conbox2{
+	
+	width: 642px;
+	height: 95px;
+	background-color: lightgray;
+	border-radius: 50px;
+	margin-top: 60px;
+}
+.conbox2:hover{
+	background-color: dimgray;
+}
+
+.conbox3{
+	
+	width: 642px;
+	height: 95px;
+	background-color: lightgray;
+	border-radius: 50px;
+	margin-top: 60px;
+}
+.conbox3:hover{
+	background-color: dimgray;
+}
+
+.conbox4{
+	
+	width: 642px;
+	height: 95px;
+	background-color: lightgray;
+	border-radius: 50px;
+	margin-top: 60px;
+}
+
+.conbox4:hover{
+	background-color: dimgray;
+}
+
+.conbox5{
+	
+	width: 642px;
+	height: 95px;
+	background-color: lightgray;
+	border-radius: 50px;
+	margin-top: 60px;
+}
+.conbox5:hover{
+	background-color: dimgray;
+}
+
+
+.conboxall{
+	margin-left: 27%;
+	margin-top: 100px;
+}
+
+.plus1{
+	margin-left: 52%;
+	margin-top: -75px;
+}
+
+.plus2{
+	margin-left: 52%;
+	margin-top: -75px;
+}
+
+.plus3{
+	margin-left: 52%;
+	margin-top: -75px;
+}
+
+.plus4{
+	margin-left: 52%;
+	margin-top: -75px;
+}
+
+.plus5{
+	margin-left: 52%;
+	margin-top: -75px;
+}
+
+
+
+
+.icon2{
+	margin-left: 45%;
+	margin-top: 150px;
+}
+
+
+
+
+.inputbox{
+	margin-left: 32%;
+	position: absolute;
+	margin-top: -28%;
+}
+
+.inputbox::placeholder{
+	margin-left: 20px;
+}
+
+
+.insbox{
+	width: 68px;
+	height: 42px;
+	background-color: lightgreen;
+	border-radius: 10px;
+	margin-top: -50px;
+	margin-left: 80%;
+	position: absolute;
+}
+
+.rarrow{
+	position: absolute;
+	margin-left: 86.5%;
+	margin-top: -37px;
+
+}
+
+input::placeholder{
+	padding-left: 30px;
+	font-size: 15px;
+}
+
+
+.page5{
+	background-color: lightgreen;
+	width: 100%;
+	height: 1000px;
+	margin-top: 350px;
+	position: relative;
+}
+
+.socialicon{
+	position: absolute;
+	margin-top: -830px;
+	margin-left: 200px;
+
+}
+
+.row1 {
+	font-size: 16px;
+	position: absolute;
+	margin-top: -780px;
+	margin-left: 55%;
+	display: inline;
+	letter-spacing: 1px;
+	font-weight: 300;
+	padding-top: 10px;
+}
+
+
+.lastpage{
+	margin-top: -300px;
+}
+
+
+.row2 {
+	font-size: 16px;
+	position: absolute;
+	margin-top: -780px;
+	margin-left: 65%;
+	display: inline;
+	letter-spacing: 1px;
+	font-weight: 300;
+	padding-top: 10px;
+}
+
+.row3 {
+	font-size: 16px;
+	position: absolute;
+	margin-top: -780px;
+	margin-left: 80%;
+	display: inline;
+	letter-spacing: 1px;
+	font-weight: 300;
+	padding-top: 10px;
+}
+
+.lastline{
+	width: 1400px;
+	position: absolute;
+	margin-top: -550px;
+
+	margin-left: 4%;
+
+}
+
+li{
+	display: inline;
+}
+
+
+
+.end{
+	margin-top: 500px;
+}
+
+
+.icontl{
+	/*padding-top: 400px;*/
+	text-align: center;
+	margin-top: 900px;
+}
+
+.rowall{
+	margin-top: 300px;
+}
